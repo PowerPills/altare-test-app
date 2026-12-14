@@ -1,0 +1,1 @@
+{"description":"Altare 免费主机连通性测试应用：验证部署、HTTPS 地址和常驻运行","engines":{"node":">=20"},"name":"altare-test-app","scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
